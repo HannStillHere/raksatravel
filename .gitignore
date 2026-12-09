@@ -12,3 +12,7 @@ wa-bot/*.pid
 .agents/
 copy website raksa travel 3/
 skills-lock.json
+.env
+.env.*
+*.key
+*.pem
